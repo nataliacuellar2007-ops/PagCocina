@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap'); 
+
+body {
+    background-color: #F8F8F8;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* === Navegación principal === */
+nav {
+    width: 100%;
+    background-color: #A8C3B0;
+    display: flex; /* Flexbox para alinear logo y menú */
+    justify-content: space-between; /* Logo a la izquierda, menú a la derecha */
+    align-items: center; /* Centrado vertical */
+}
+
+.Nombre_logo {
+    display: flex; /* Logo y nombre en línea */
+    align-items: center;
+    margin-left: 2px;
+}
+
+.search-item form {
+    display: flex; /* Input y botón en línea */
+    align-items: center;
+}
+
+.buscar {
+    padding: 0.5em;
+    border: none;
+    border-radius: 8px;
+}
+
+.btn-buscar {
+    background: #78aa87;
+    border: none;
+    margin-left: 2%;
+    padding: 0.6em;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-buscar:hover {
+    background: #5a8d68;
+}
+
+nav ul {
+    display: flex; /* Flex para los li en línea */
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin-right: 2%;
+    gap: 0.5em;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    transition: 1s all;
+    padding: 1em;
+    border-radius: 8px;
+}
+
+nav ul li:hover {
+    background-color: #78aa87;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    font-weight: bolder;
+    font-size: 60px;
+    color: #ffffff;
+    margin: 0;
+    padding: 1% 0%;
+}
+
+.img-logo {
+    width: 6em;
+    margin-left: 10px;
+}
+
+#menu-toggle { display: none; }
+.menu_btn { display: none; font-size: 2em; cursor: pointer; margin-right: 3%; color: white; }
+
+/* === Banner principal === */
+.banner {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 80vh;
+    background-image: url('imagenes/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 5%;
+    color: #F8F8F8;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+.banner-content {
+    position: relative;
+    max-width: 68rem;
+    text-align: center;
+    z-index: 1;
+}
+
+.banner-content h1 {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 4rem;
+    color: #fff;
+    margin-bottom: 0.6rem;
+    line-height: 1.05;
+}
+
+.banner-content p {
+    font-family: Work Sans, sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+    color: #fff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.2rem;
+    background: #A7C7E7;
+    color: #2E2E2E;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+
+.btn:hover { background-color: #7fabd6; }
+
+/* === Sección Recetas === */
+.recetas {
+    background-color: #F8F8F8;
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.desayuno, .almuerzo, .snacks, .recom{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    justify-content: center;
+}
+
+.card {
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 0.3rem 0.8rem rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    box-sizing: border-box;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.desayuno .card { background-color: #f1d5e2; }
+.almuerzo .card { background-color: #F6D7C1; }
+.snacks .card { background-color: #d1e0ee; }
+.recom .card { background-color: #c5dbcc; }
+
+
+.card:hover {
+    transform: translateY(-0.4rem);
+    box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.card h2 {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin: 5px 0 20px 0;
+    color: #2E2E2E;
+    text-align: center;
+}
+.card h3 {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 2rem;
+    margin: 5px 0 20px 0;
+    color: #2E2E2E;
+    text-align: center;
+}
+
+.card p{
+    font-size: 1rem;
+    color: #2E2E2E;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* Títulos de secciones */
+.titulos-recetas h2 {
+    margin: 0;
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 3.7rem;
+    color: #ffffff;
+    text-align: center;
+    padding: 0.2em;
+}
+
+.titulos-recetas-1 { background-color: #A7C7E7; }
+.titulos-recetas-2 { background-color: #A8C3B0; }
+.titulos-recetas-3 { background-color: #E9B7CE; }
+
+/* === Sección Recomendaciones (Blog) === */
+.recomendaciones {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F8F8F8;
+}
+
+.recomendaciones h2 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-family: "Dancing Script", cursive;
+    font-size: 3rem;
+    color: #ffffff;
+    background-color: #F6D7C1;
+    font-weight: 700;
+    padding: 0.2em;
+}
+
+.card a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #A8C3B0;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.card a:hover {
+    background-color: #78aa87;
+}
+
+/* === Footer === */
+footer {
+    background-color: #8E8D8A;
+    color: rgb(31, 12, 134);
+    line-height: 30px;
+    text-align: center;
+    padding: 45px;
+}
+
+/* === Responsive === */
+@media screen and (max-width: 1000px) {
+    nav { flex-wrap: wrap; }
+    .menu_btn { display: block; }
+    .menu {
+        width: 100%;
+        flex-direction: column;
+        display: none;
+    }
+    .menu li {
+        text-align: center;
+        padding: 0.8em 0;
+        width: 100%;
+    }
+    #menu-toggle:checked + .menu_btn + .menu { display: flex; }
+    .search-item { margin-left: 0; width: 100%; }
+    .search-item form { flex-direction: row; width: 100%; }
+    .buscar { width: 80%; }
+    .btn-buscar { width: 20%; }
+}
+
+@media screen and (max-width: 600px) {
+    .banner-content h1 { font-size: 2.5rem; }
+    .banner-content p { font-size: 1rem; }
+    .titulos-recetas h2 { font-size: 2.5rem; }
+    .card h2 { font-size: 1.5rem; }
+    .recomendaciones h2 { font-size: 2rem; }
+}
